@@ -14,7 +14,7 @@
     "author": "",
     "license": "MIT",
     "dependencies": {
-        "ws": "^8.14.2",
+        "ws": "^8.23.0",
         "easymidi": "^3.0.1",
         "qrcode-terminal": "^0.12.0"
     }
